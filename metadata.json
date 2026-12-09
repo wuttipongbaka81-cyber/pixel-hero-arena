@@ -1,0 +1,6 @@
+{
+  "name": "Chibi Hero Arena",
+  "description": "A turn-based chibi gacha RPG with 3v3 elemental combat, animated summons, squad upgrades, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
